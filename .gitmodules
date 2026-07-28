@@ -1,0 +1,3 @@
+[submodule "shared-memory"]
+	path = shared-memory
+	url = ../grove-memory.git

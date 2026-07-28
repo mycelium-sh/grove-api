@@ -1,0 +1,35 @@
+Files that Mycelium (`myc`) scaffolded into this repository are MIT-licensed
+(D14, D34): workflow caller stubs, agent instruction files, submodule
+configuration, rulesets, and shared-memory scaffolding. What you write into
+this repository afterwards is yours, under whatever license you choose.
+
+The `myc` CLI itself is AGPL-3.0-or-later. That governs the tool, not its
+output: running it puts no license obligation on this repository.
+
+Markdown files carry no SPDX header line because Markdown's only comment syntax
+is the HTML comment, which the poison lint bans as a cross-tool cloaking
+channel (RFC-0002 §4.1c) — this file covers them.
+
+SPDX-License-Identifier: MIT
+
+MIT License
+
+Copyright (c) mycelium-sh and the grove contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
